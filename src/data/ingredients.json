@@ -1,0 +1,1274 @@
+[
+  {
+    "id": "flour-cake",
+    "name": "薄力粉",
+    "yomi": "はくりきこ",
+    "displayName": "小麦粉",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 349,
+      "proteinG": 8.3,
+      "fatG": 1.5,
+      "carbsG": 75.8,
+      "saltG": 0
+    },
+    "allergenIds": [
+      4
+    ],
+    "source": "八訂-01063"
+  },
+  {
+    "id": "flour-bread",
+    "name": "強力粉",
+    "yomi": "きょうりきこ",
+    "displayName": "小麦粉",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 337,
+      "proteinG": 11.8,
+      "fatG": 1.5,
+      "carbsG": 71.7,
+      "saltG": 0
+    },
+    "allergenIds": [
+      4
+    ],
+    "source": "八訂-01064"
+  },
+  {
+    "id": "cornstarch",
+    "name": "コーンスターチ",
+    "yomi": "こーんすたーち",
+    "displayName": "コーンスターチ",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 354,
+      "proteinG": 0.1,
+      "fatG": 0.7,
+      "carbsG": 86.3,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-01072"
+  },
+  {
+    "id": "rice-flour",
+    "name": "米粉",
+    "yomi": "こめこ",
+    "displayName": "米粉",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 356,
+      "proteinG": 6,
+      "fatG": 0.7,
+      "carbsG": 81.9,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-01088"
+  },
+  {
+    "id": "almond-powder",
+    "name": "アーモンドパウダー",
+    "yomi": "あーもんどぱうだー",
+    "displayName": "アーモンド",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 587,
+      "proteinG": 18.6,
+      "fatG": 51.8,
+      "carbsG": 19.7,
+      "saltG": 0
+    },
+    "allergenIds": [
+      9
+    ],
+    "source": "八訂-05001"
+  },
+  {
+    "id": "coconut-powder",
+    "name": "ココナッツパウダー",
+    "yomi": "ここなっつぱうだー",
+    "displayName": "ココナッツ",
+    "category": "粉類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 668,
+      "proteinG": 6.1,
+      "fatG": 65.8,
+      "carbsG": 23.7,
+      "saltG": 0.05
+    },
+    "allergenIds": [],
+    "source": "八訂-07034"
+  },
+  {
+    "id": "sugar-white",
+    "name": "上白糖",
+    "yomi": "じょうはくとう",
+    "displayName": "砂糖",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 384,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 99.3,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-03003"
+  },
+  {
+    "id": "sugar-granulated",
+    "name": "グラニュー糖",
+    "yomi": "ぐらにゅーとう",
+    "displayName": "砂糖",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 387,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 100,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-03005"
+  },
+  {
+    "id": "sugar-powdered",
+    "name": "粉砂糖",
+    "yomi": "こなざとう",
+    "displayName": "砂糖",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 386,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 99.7,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-03006"
+  },
+  {
+    "id": "sugar-brown",
+    "name": "三温糖",
+    "yomi": "さんおんとう",
+    "displayName": "砂糖",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 382,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 98.7,
+      "saltG": 0.03
+    },
+    "allergenIds": [],
+    "source": "八訂-03004"
+  },
+  {
+    "id": "sugar-black",
+    "name": "黒砂糖",
+    "yomi": "くろざとう",
+    "displayName": "黒砂糖",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 354,
+      "proteinG": 1.7,
+      "fatG": 0,
+      "carbsG": 89.7,
+      "saltG": 0.07
+    },
+    "allergenIds": [],
+    "source": "八訂-03002"
+  },
+  {
+    "id": "honey",
+    "name": "はちみつ",
+    "yomi": "はちみつ",
+    "displayName": "はちみつ",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 294,
+      "proteinG": 0.2,
+      "fatG": 0,
+      "carbsG": 79.7,
+      "saltG": 0.02
+    },
+    "allergenIds": [],
+    "source": "八訂-03023"
+  },
+  {
+    "id": "maple-syrup",
+    "name": "メープルシロップ",
+    "yomi": "めーぷるしろっぷ",
+    "displayName": "メープルシロップ",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 257,
+      "proteinG": 0.1,
+      "fatG": 0,
+      "carbsG": 66.3,
+      "saltG": 0.02
+    },
+    "allergenIds": [],
+    "source": "八訂-03024"
+  },
+  {
+    "id": "mizuame",
+    "name": "水あめ",
+    "yomi": "みずあめ",
+    "displayName": "水あめ",
+    "category": "糖類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 328,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 85,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-03022"
+  },
+  {
+    "id": "butter-unsalted",
+    "name": "無塩バター",
+    "yomi": "むえんばたー",
+    "displayName": "バター",
+    "category": "油脂類",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 720,
+      "proteinG": 0.5,
+      "fatG": 83,
+      "carbsG": 0.2,
+      "saltG": 0
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-14003"
+  },
+  {
+    "id": "butter-salted",
+    "name": "有塩バター",
+    "yomi": "ゆうえんばたー",
+    "displayName": "バター",
+    "category": "油脂類",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 700,
+      "proteinG": 0.6,
+      "fatG": 81,
+      "carbsG": 0.2,
+      "saltG": 1.9
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-14002"
+  },
+  {
+    "id": "margarine",
+    "name": "マーガリン",
+    "yomi": "まーがりん",
+    "displayName": "マーガリン",
+    "category": "油脂類",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 715,
+      "proteinG": 0.4,
+      "fatG": 81.6,
+      "carbsG": 0.5,
+      "saltG": 1.3
+    },
+    "allergenIds": [
+      20
+    ],
+    "source": "八訂-14006"
+  },
+  {
+    "id": "salad-oil",
+    "name": "サラダ油",
+    "yomi": "さらだゆ",
+    "displayName": "食用植物油脂",
+    "category": "油脂類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 886,
+      "proteinG": 0,
+      "fatG": 100,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-14015"
+  },
+  {
+    "id": "olive-oil",
+    "name": "オリーブオイル",
+    "yomi": "おりーぶおいる",
+    "displayName": "オリーブ油",
+    "category": "油脂類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 894,
+      "proteinG": 0,
+      "fatG": 100,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-14008"
+  },
+  {
+    "id": "coconut-oil",
+    "name": "ココナッツオイル",
+    "yomi": "ここなっつおいる",
+    "displayName": "やし油",
+    "category": "油脂類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 886,
+      "proteinG": 0,
+      "fatG": 100,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-14010"
+  },
+  {
+    "id": "shortening",
+    "name": "ショートニング",
+    "yomi": "しょーとにんぐ",
+    "displayName": "ショートニング",
+    "category": "油脂類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 886,
+      "proteinG": 0,
+      "fatG": 99.9,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-14005"
+  },
+  {
+    "id": "egg-whole",
+    "name": "鶏卵（全卵）",
+    "yomi": "けいらん ぜんらん たまご",
+    "displayName": "卵",
+    "category": "卵類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 142,
+      "proteinG": 12.2,
+      "fatG": 10.2,
+      "carbsG": 0.4,
+      "saltG": 0.4
+    },
+    "allergenIds": [
+      6
+    ],
+    "source": "八訂-12004"
+  },
+  {
+    "id": "egg-yolk",
+    "name": "卵黄",
+    "yomi": "らんおう きみ",
+    "displayName": "卵黄",
+    "category": "卵類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 336,
+      "proteinG": 16.5,
+      "fatG": 34.3,
+      "carbsG": 0.1,
+      "saltG": 0.1
+    },
+    "allergenIds": [
+      6
+    ],
+    "source": "八訂-12005"
+  },
+  {
+    "id": "egg-white",
+    "name": "卵白",
+    "yomi": "らんぱく しろみ",
+    "displayName": "卵白",
+    "category": "卵類",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 44,
+      "proteinG": 10.5,
+      "fatG": 0,
+      "carbsG": 0.5,
+      "saltG": 0.5
+    },
+    "allergenIds": [
+      6
+    ],
+    "source": "八訂-12006"
+  },
+  {
+    "id": "milk-raw",
+    "name": "牛乳",
+    "yomi": "ぎゅうにゅう",
+    "displayName": "牛乳",
+    "category": "乳製品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 61,
+      "proteinG": 3.3,
+      "fatG": 3.8,
+      "carbsG": 4.8,
+      "saltG": 0.1
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13003"
+  },
+  {
+    "id": "cream-fresh",
+    "name": "生クリーム",
+    "yomi": "なまくりーむ",
+    "displayName": "クリーム（乳製品）",
+    "category": "乳製品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 404,
+      "proteinG": 2,
+      "fatG": 43,
+      "carbsG": 3.1,
+      "saltG": 0.1
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13013"
+  },
+  {
+    "id": "cream-cheese",
+    "name": "クリームチーズ",
+    "yomi": "くりーむちーず",
+    "displayName": "クリームチーズ",
+    "category": "乳製品",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 313,
+      "proteinG": 8.2,
+      "fatG": 33,
+      "carbsG": 2.3,
+      "saltG": 0.7
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13029"
+  },
+  {
+    "id": "yogurt-plain",
+    "name": "プレーンヨーグルト",
+    "yomi": "ぷれーんよーぐると",
+    "displayName": "ヨーグルト",
+    "category": "乳製品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 56,
+      "proteinG": 3.6,
+      "fatG": 3,
+      "carbsG": 4.9,
+      "saltG": 0.1
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13038"
+  },
+  {
+    "id": "skim-milk-powder",
+    "name": "脱脂粉乳",
+    "yomi": "だっしふんにゅう すきむみるく",
+    "displayName": "脱脂粉乳",
+    "category": "乳製品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 354,
+      "proteinG": 34,
+      "fatG": 1,
+      "carbsG": 53.3,
+      "saltG": 1.4
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13015"
+  },
+  {
+    "id": "condensed-milk",
+    "name": "練乳（加糖）",
+    "yomi": "れんにゅう かとう",
+    "displayName": "加糖練乳",
+    "category": "乳製品",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 331,
+      "proteinG": 7.7,
+      "fatG": 8.5,
+      "carbsG": 56,
+      "saltG": 0.2
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-13017"
+  },
+  {
+    "id": "chocolate-dark",
+    "name": "ビターチョコレート",
+    "yomi": "びたーちょこれーと",
+    "displayName": "チョコレート",
+    "category": "チョコ・ココア",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 572,
+      "proteinG": 10,
+      "fatG": 40.6,
+      "carbsG": 42.4,
+      "saltG": 0.02
+    },
+    "allergenIds": [],
+    "source": "八訂-15103"
+  },
+  {
+    "id": "chocolate-milk",
+    "name": "ミルクチョコレート",
+    "yomi": "みるくちょこれーと",
+    "displayName": "チョコレート",
+    "category": "チョコ・ココア",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 550,
+      "proteinG": 7.2,
+      "fatG": 34.1,
+      "carbsG": 55.8,
+      "saltG": 0.15
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-15104"
+  },
+  {
+    "id": "chocolate-white",
+    "name": "ホワイトチョコレート",
+    "yomi": "ほわいとちょこれーと",
+    "displayName": "チョコレート",
+    "category": "チョコ・ココア",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 588,
+      "proteinG": 7.3,
+      "fatG": 39.5,
+      "carbsG": 50.9,
+      "saltG": 0.18
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "八訂-15105"
+  },
+  {
+    "id": "cocoa-powder",
+    "name": "ココアパウダー",
+    "yomi": "ここあぱうだー",
+    "displayName": "ココアパウダー",
+    "category": "チョコ・ココア",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 271,
+      "proteinG": 18.5,
+      "fatG": 21.6,
+      "carbsG": 42.4,
+      "saltG": 0.04
+    },
+    "allergenIds": [],
+    "source": "八訂-16046"
+  },
+  {
+    "id": "walnut",
+    "name": "くるみ",
+    "yomi": "くるみ",
+    "displayName": "くるみ",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 674,
+      "proteinG": 14.6,
+      "fatG": 68.8,
+      "carbsG": 11.7,
+      "saltG": 0
+    },
+    "allergenIds": [
+      3
+    ],
+    "source": "八訂-05014"
+  },
+  {
+    "id": "almond-whole",
+    "name": "アーモンド（ホール）",
+    "yomi": "あーもんど ほーる",
+    "displayName": "アーモンド",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 587,
+      "proteinG": 18.6,
+      "fatG": 51.8,
+      "carbsG": 19.7,
+      "saltG": 0
+    },
+    "allergenIds": [
+      9
+    ],
+    "source": "八訂-05001"
+  },
+  {
+    "id": "cashew-nut",
+    "name": "カシューナッツ",
+    "yomi": "かしゅーなっつ",
+    "displayName": "カシューナッツ",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 576,
+      "proteinG": 19.8,
+      "fatG": 47.6,
+      "carbsG": 26.7,
+      "saltG": 0.01
+    },
+    "allergenIds": [
+      14
+    ],
+    "source": "八訂-05009"
+  },
+  {
+    "id": "pistachio",
+    "name": "ピスタチオ",
+    "yomi": "ぴすたちお",
+    "displayName": "ピスタチオ",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 601,
+      "proteinG": 17.4,
+      "fatG": 56.1,
+      "carbsG": 20.9,
+      "saltG": 0.02
+    },
+    "allergenIds": [],
+    "source": "八訂-05024"
+  },
+  {
+    "id": "macadamia",
+    "name": "マカダミアナッツ",
+    "yomi": "まかだみあなっつ",
+    "displayName": "マカダミアナッツ",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 720,
+      "proteinG": 8.3,
+      "fatG": 76.7,
+      "carbsG": 12.2,
+      "saltG": 0.01
+    },
+    "allergenIds": [],
+    "source": "八訂-05020"
+  },
+  {
+    "id": "peanut",
+    "name": "落花生",
+    "yomi": "らっかせい ぴーなっつ",
+    "displayName": "落花生",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 562,
+      "proteinG": 25.4,
+      "fatG": 47.5,
+      "carbsG": 18.8,
+      "saltG": 0
+    },
+    "allergenIds": [
+      8
+    ],
+    "source": "八訂-05032"
+  },
+  {
+    "id": "sesame-white",
+    "name": "白ごま",
+    "yomi": "しろごま",
+    "displayName": "ごま",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 578,
+      "proteinG": 20.3,
+      "fatG": 51.9,
+      "carbsG": 18.4,
+      "saltG": 0
+    },
+    "allergenIds": [
+      17
+    ],
+    "source": "八訂-05011"
+  },
+  {
+    "id": "sesame-black",
+    "name": "黒ごま",
+    "yomi": "くろごま",
+    "displayName": "ごま",
+    "category": "ナッツ・種実",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 578,
+      "proteinG": 20.3,
+      "fatG": 51.9,
+      "carbsG": 18.4,
+      "saltG": 0
+    },
+    "allergenIds": [
+      17
+    ],
+    "source": "八訂-05012"
+  },
+  {
+    "id": "lemon-juice",
+    "name": "レモン汁",
+    "yomi": "れもんじる れもんじゅーす",
+    "displayName": "レモン果汁",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 24,
+      "proteinG": 0.4,
+      "fatG": 0.2,
+      "carbsG": 8.6,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-07140"
+  },
+  {
+    "id": "strawberry",
+    "name": "いちご",
+    "yomi": "いちご",
+    "displayName": "いちご",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 31,
+      "proteinG": 0.9,
+      "fatG": 0.1,
+      "carbsG": 8.5,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-07012"
+  },
+  {
+    "id": "blueberry",
+    "name": "ブルーベリー",
+    "yomi": "ぶるーべりー",
+    "displayName": "ブルーベリー",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 48,
+      "proteinG": 0.5,
+      "fatG": 0.1,
+      "carbsG": 12.9,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-07114"
+  },
+  {
+    "id": "banana",
+    "name": "バナナ",
+    "yomi": "ばなな",
+    "displayName": "バナナ",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 93,
+      "proteinG": 1.1,
+      "fatG": 0.2,
+      "carbsG": 22.5,
+      "saltG": 0
+    },
+    "allergenIds": [
+      22
+    ],
+    "source": "八訂-07107"
+  },
+  {
+    "id": "apple",
+    "name": "りんご",
+    "yomi": "りんご",
+    "displayName": "りんご",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 53,
+      "proteinG": 0.1,
+      "fatG": 0.2,
+      "carbsG": 14.3,
+      "saltG": 0
+    },
+    "allergenIds": [
+      27
+    ],
+    "source": "八訂-07148"
+  },
+  {
+    "id": "orange-peel",
+    "name": "オレンジピール",
+    "yomi": "おれんじぴーる",
+    "displayName": "オレンジピール",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 340,
+      "proteinG": 0.4,
+      "fatG": 0.2,
+      "carbsG": 84.9,
+      "saltG": 0.1
+    },
+    "allergenIds": [
+      13
+    ],
+    "source": "八訂-07167"
+  },
+  {
+    "id": "raisin",
+    "name": "レーズン",
+    "yomi": "れーずん ほしぶどう",
+    "displayName": "レーズン",
+    "category": "果物",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 301,
+      "proteinG": 2.7,
+      "fatG": 0.2,
+      "carbsG": 80.7,
+      "saltG": 0.03
+    },
+    "allergenIds": [],
+    "source": "八訂-07047"
+  },
+  {
+    "id": "jam-strawberry",
+    "name": "いちごジャム",
+    "yomi": "いちごじゃむ",
+    "displayName": "いちごジャム",
+    "category": "果物加工品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 256,
+      "proteinG": 0.4,
+      "fatG": 0.1,
+      "carbsG": 62,
+      "saltG": 0.03
+    },
+    "allergenIds": [],
+    "source": "八訂-07149"
+  },
+  {
+    "id": "marmalade",
+    "name": "マーマレード",
+    "yomi": "まーまれーど",
+    "displayName": "マーマレード",
+    "category": "果物加工品",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 256,
+      "proteinG": 0.3,
+      "fatG": 0.1,
+      "carbsG": 63.3,
+      "saltG": 0.04
+    },
+    "allergenIds": [
+      13
+    ],
+    "source": "八訂-07150"
+  },
+  {
+    "id": "matcha",
+    "name": "抹茶",
+    "yomi": "まっちゃ",
+    "displayName": "抹茶",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 324,
+      "proteinG": 30.6,
+      "fatG": 5.3,
+      "carbsG": 38.5,
+      "saltG": 0.02
+    },
+    "allergenIds": [],
+    "source": "八訂-16041"
+  },
+  {
+    "id": "tea-powder",
+    "name": "紅茶（茶葉）",
+    "yomi": "こうちゃ ちゃば",
+    "displayName": "紅茶",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 311,
+      "proteinG": 20.3,
+      "fatG": 2.5,
+      "carbsG": 51.7,
+      "saltG": 0.08
+    },
+    "allergenIds": [],
+    "source": "八訂-16043"
+  },
+  {
+    "id": "coffee-powder",
+    "name": "インスタントコーヒー",
+    "yomi": "いんすたんとこーひー",
+    "displayName": "コーヒー",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 287,
+      "proteinG": 14.7,
+      "fatG": 0.3,
+      "carbsG": 56.5,
+      "saltG": 0.18
+    },
+    "allergenIds": [],
+    "source": "八訂-16047"
+  },
+  {
+    "id": "vanilla-essence",
+    "name": "バニラエッセンス",
+    "yomi": "ばにらえっせんす",
+    "displayName": "香料",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "使用量微量のため0とする"
+  },
+  {
+    "id": "cinnamon",
+    "name": "シナモン",
+    "yomi": "しなもん",
+    "displayName": "シナモン",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 364,
+      "proteinG": 3.6,
+      "fatG": 3.5,
+      "carbsG": 79.6,
+      "saltG": 0.06
+    },
+    "allergenIds": [],
+    "source": "八訂-17007"
+  },
+  {
+    "id": "rum",
+    "name": "ラム酒",
+    "yomi": "らむしゅ",
+    "displayName": "ラム酒",
+    "category": "香料・副材料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 228,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0.1,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "八訂-16003"
+  },
+  {
+    "id": "baking-powder",
+    "name": "ベーキングパウダー",
+    "yomi": "べーきんぐぱうだー",
+    "displayName": "膨張剤",
+    "category": "膨張剤",
+    "isComposite": true,
+    "nutrition": {
+      "energyKcal": 127,
+      "proteinG": 0,
+      "fatG": 1.1,
+      "carbsG": 29,
+      "saltG": 13.1
+    },
+    "allergenIds": [],
+    "source": "八訂-17079"
+  },
+  {
+    "id": "baking-soda",
+    "name": "重曹",
+    "yomi": "じゅうそう",
+    "displayName": "重曹",
+    "category": "膨張剤",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 39.4
+    },
+    "allergenIds": [],
+    "source": "八訂-17080"
+  },
+  {
+    "id": "gelatin",
+    "name": "ゼラチン",
+    "yomi": "ぜらちん",
+    "displayName": "ゼラチン",
+    "category": "凝固剤",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 344,
+      "proteinG": 87.6,
+      "fatG": 0.3,
+      "carbsG": 0,
+      "saltG": 0.72
+    },
+    "allergenIds": [
+      28
+    ],
+    "source": "八訂-11222"
+  },
+  {
+    "id": "agar",
+    "name": "粉寒天",
+    "yomi": "こなかんてん かんてん",
+    "displayName": "寒天",
+    "category": "凝固剤",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 154,
+      "proteinG": 2.4,
+      "fatG": 0.2,
+      "carbsG": 74.1,
+      "saltG": 0.07
+    },
+    "allergenIds": [],
+    "source": "八訂-09002"
+  },
+  {
+    "id": "salt",
+    "name": "食塩",
+    "yomi": "しょくえん しお",
+    "displayName": "食塩",
+    "category": "調味料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 99.5
+    },
+    "allergenIds": [],
+    "source": "八訂-17012"
+  },
+  {
+    "id": "soy-sauce",
+    "name": "しょうゆ",
+    "yomi": "しょうゆ",
+    "displayName": "しょうゆ",
+    "category": "調味料",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 71,
+      "proteinG": 7.7,
+      "fatG": 0,
+      "carbsG": 10.1,
+      "saltG": 14.5
+    },
+    "allergenIds": [
+      4,
+      20
+    ],
+    "source": "八訂-17007"
+  },
+  {
+    "id": "water",
+    "name": "水",
+    "yomi": "みず",
+    "displayName": "水",
+    "category": "その他",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "-"
+  },
+  {
+    "id": "milk-fat",
+    "name": "乳脂肪",
+    "yomi": "にゅうしぼう",
+    "displayName": "乳脂肪",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 886,
+      "proteinG": 0,
+      "fatG": 100,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "milk-solid-nonfat",
+    "name": "無脂乳固形分",
+    "yomi": "むしにゅうこけいぶん",
+    "displayName": "無脂乳固形分",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 354,
+      "proteinG": 34,
+      "fatG": 1,
+      "carbsG": 53.3,
+      "saltG": 1.4
+    },
+    "allergenIds": [
+      7
+    ],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "vegetable-oil",
+    "name": "植物油脂",
+    "yomi": "しょくぶつゆし",
+    "displayName": "食用植物油脂",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 886,
+      "proteinG": 0,
+      "fatG": 100,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "soy-lecithin",
+    "name": "大豆レシチン",
+    "yomi": "だいずれしちん",
+    "displayName": "乳化剤",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [
+      20
+    ],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "sodium-bicarbonate",
+    "name": "炭酸水素ナトリウム",
+    "yomi": "たんさんすいそなとりうむ",
+    "displayName": "膨張剤",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "acidulant",
+    "name": "酸性剤",
+    "yomi": "さんせいざい",
+    "displayName": "膨張剤",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "複合原材料展開用"
+  },
+  {
+    "id": "lactic-acid-bacteria",
+    "name": "乳酸菌",
+    "yomi": "にゅうさんきん",
+    "displayName": "乳酸菌",
+    "category": "内部用",
+    "isComposite": false,
+    "nutrition": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "carbsG": 0,
+      "saltG": 0
+    },
+    "allergenIds": [],
+    "source": "複合原材料展開用"
+  }
+]

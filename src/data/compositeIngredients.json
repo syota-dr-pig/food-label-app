@@ -1,0 +1,51 @@
+[
+  {
+    "parentId": "butter-unsalted",
+    "children": [
+      { "childId": "milk-fat", "ratio": 0.83 },
+      { "childId": "water", "ratio": 0.16 },
+      { "childId": "milk-solid-nonfat", "ratio": 0.01 }
+    ]
+  },
+  {
+    "parentId": "butter-salted",
+    "children": [
+      { "childId": "milk-fat", "ratio": 0.81 },
+      { "childId": "water", "ratio": 0.16 },
+      { "childId": "salt", "ratio": 0.015 },
+      { "childId": "milk-solid-nonfat", "ratio": 0.015 }
+    ]
+  },
+  {
+    "parentId": "margarine",
+    "children": [
+      { "childId": "vegetable-oil", "ratio": 0.80 },
+      { "childId": "water", "ratio": 0.16 },
+      { "childId": "salt", "ratio": 0.02 },
+      { "childId": "soy-lecithin", "ratio": 0.02 }
+    ]
+  },
+  {
+    "parentId": "baking-powder",
+    "children": [
+      { "childId": "cornstarch", "ratio": 0.30 },
+      { "childId": "sodium-bicarbonate", "ratio": 0.30 },
+      { "childId": "acidulant", "ratio": 0.40 }
+    ]
+  },
+  {
+    "parentId": "condensed-milk",
+    "children": [
+      { "childId": "milk-raw", "ratio": 0.55 },
+      { "childId": "sugar-white", "ratio": 0.45 }
+    ]
+  },
+  {
+    "parentId": "cream-cheese",
+    "children": [
+      { "childId": "milk-raw", "ratio": 0.90 },
+      { "childId": "salt", "ratio": 0.01 },
+      { "childId": "lactic-acid-bacteria", "ratio": 0.09 }
+    ]
+  }
+]
